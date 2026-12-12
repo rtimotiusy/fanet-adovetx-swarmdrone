@@ -1,0 +1,9 @@
+/.lock-ns3_*
+/build/
+/cmake-cache/
+__pycache__/
+*.py[cod]
+
+/results/*
+!/results/ALL_SUMMARY.csv
+!/results/graphs/
